@@ -2,7 +2,9 @@
 
 This repository is the official implementation of [Story Morals: Surfacing value-driven narrative schemas using large language models](https://aclanthology.org/2024.emnlp-main.723/). 
 
-This contains the data, codebooks, and prompts used for the project, as well as the code to reproduce our results. Below is the breakdown of the repo structure.
+This contains the data, codebooks, and prompts used for the project, as well as the code to reproduce our results.
+
+For additional data visualizations and exploration of the results, see [our data viz](https://davidghobson1.github.io/visuals/story-morals/) page.
 
 <p align="center">
     <img src="https://github.com/davidghobson1/llm-story-morals/blob/main/images/moral_pipeline.png?raw=true" alt="Results Image" width="550"/>
